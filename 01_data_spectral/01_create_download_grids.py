@@ -2,7 +2,7 @@
 # ---------------------------------------------------------------------------
 # Create download grids
 # Author: Timm Nawrocki
-# Last Updated: 2026-11-11
+# Last Updated: 2026-12-17 (SJ)
 # Usage: Must be executed in a Python 3.12+ installation.
 # Description: 'Create download grids' creates 1 km grids covering the map domain that are sized appropriately for server requests for the imagery download step.
 # ---------------------------------------------------------------------------
@@ -19,11 +19,13 @@ from akutils import *
 ####____________________________________________________
 
 # Set root directory
-drive = 'C:/'
+drive = "C:/Users/sjohnson49/Documents"
 root_folder = 'ACCS_Work'
 
+# "C:\Users\sjohnson49\Documents\ACCS_Work\Projects\Pew_Peatland_LowerKenai\data\data_input"
+
 # Define folder structure
-project_folder = os.path.join(drive, root_folder, 'Projects/VegetationEcology/Pew_Peatland_LowerKenai/data')
+project_folder = os.path.join(drive, root_folder, 'Projects/Pew_Peatland_LowerKenai/data')
 region_geopackage = os.path.join(project_folder, 'data_input/region_data/region_data_3338.gpkg')
 
 # Define input files
